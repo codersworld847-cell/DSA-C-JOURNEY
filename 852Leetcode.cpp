@@ -1,12 +1,11 @@
 class Solution {
 public:
-    int peakIndexInMountainArray( arr) {
+    int peakIndexInMountainArray(vector<int>& arr) {
          int start=0,end= arr.size()-1,mid;
         
         
         while(start<=end){
             mid=end+(start-end)/2;
-            // mid=start+(end-start)/2    ; give a run time error and why ?   see it by dry run
             if(arr[mid]>arr[mid-1] && arr[mid]>arr[mid+1])
              {
               return mid;
