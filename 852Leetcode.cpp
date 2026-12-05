@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int peakIndexInMountainArray(vector<int>& arr) {
+    int peakIndexInMountainArray( arr) {
          int start=0,end= arr.size()-1,mid;
         
         
